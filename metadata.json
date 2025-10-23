@@ -1,0 +1,5 @@
+{
+  "name": "FP&A Graph Analyzer",
+  "description": "Upload an image of your FP&A or finance graph to receive an AI-powered summary with data storytelling for CFOs, get feedback on your graph's visual design, and chat with an AI assistant about your data.",
+  "requestFramePermissions": []
+}
